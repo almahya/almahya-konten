@@ -40,3 +40,4 @@
 | 2026-11-28 | reels | Gagal login SSCASN? Tenang (cover foto Prof. Zudan dari pengguna; IG + TikTok + YouTube + Threads) | posts/2026-11-28-0840-reels-gagal-login-sscasn | (IG tidak mengembalikan id) |
 | 2026-11-28 | reels | Panduan daftar CPNS 1/2: login sampai pilih formasi (IG + TikTok + YouTube + Threads; dari Buku Panduan SSCASN) | posts/2026-11-28-1940-reels-panduan-cpns-1 | 17884237317548453 |
 | 2026-11-28 | reels | Panduan daftar CPNS 2/2: dokumen sampai kartu ujian (IG + TikTok + YouTube + Threads; dari Buku Panduan SSCASN) | posts/2026-11-28-1940-reels-panduan-cpns-2 | 18156833461551917 |
+| 2026-11-28 | reels | Testimoni peserta (cuplikan Story, musik + sfx; IG + TikTok + YouTube) | posts/2026-11-28-2225-reels-testimoni-peserta | 18065931569801750 |
