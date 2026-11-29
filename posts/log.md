@@ -42,3 +42,4 @@
 | 2026-11-28 | reels | Panduan daftar CPNS 2/2: dokumen sampai kartu ujian (IG + TikTok + YouTube + Threads; dari Buku Panduan SSCASN) | posts/2026-11-28-1940-reels-panduan-cpns-2 | 18156833461551917 |
 | 2026-11-28 | reels | Testimoni peserta (cuplikan Story, musik + sfx; IG + TikTok + YouTube) | posts/2026-11-28-2225-reels-testimoni-peserta | 18065931569801750 |
 | 2026-11-29 | reels | 10 jabatan formasi terbanyak CPNS 2026 + grup WA + Cari Formasi (IG + TikTok + YouTube + Threads) | posts/2026-11-29-0835-reels-top10-formasi | 18362641447223868 |
+| 2026-11-29 | reels | formasi Manggala Agni: 5.465 formasi (SSCASN Pemula 3.825 + Terampil 1.640) + segitiga api (soal: Soal_MA-KU-05 no.48), 88 dtk (IG + TikTok [under review] + YouTube Shorts youtube.com/shorts/OKtnMbmfDYU + Threads; TikTok/YT/Threads memakai versi 720p 3,3 MB) | posts/2026-11-29-0900-reels-formasi-manggala-agni | 18100436333671094 |
