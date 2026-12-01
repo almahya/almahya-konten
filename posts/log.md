@@ -53,3 +53,4 @@
 | 2026-12-01 | Reels | Tips pilih formasi (kopi vertikal): 2 hal kebutuhan + kualifikasi pendidikan - IG, TikTok (under review), Threads, YouTube Shorts; Facebook tidak | posts/2026-12-01-0850-reels-tips-pilih-formasi-kopi | 17920878504550054 |
 | 2026-12-01 | Reels | 2 tips jitu pilih formasi CPNS (kualifikasi pendidikan + jumlah kebutuhan, filter jumlah jurusan almahya.id) - IG, TikTok (under review), Threads, YouTube Shorts; Facebook tidak | posts/2026-12-01-1010-reels-2-tips-pilih-formasi | 17889624840503362 |
 | 2026-12-01 | reels | Gagal gara-gara umur (filter usia formasi); IG+TikTok+Threads+YouTube Shorts+Facebook | posts/2026-12-01-1430-reels-gagal-gara-gara-umur | 18091467332300894 |
+| 2026-12-01 | reels | Persiapan ujian: tryout 15 paket (10 pola 2019-2024 + 5 terbaru), SKB sesuai formasi, kelas online Kak Rusli; IG+TikTok(under review)+Threads+YouTube Shorts+Facebook | posts/2026-12-01-1530-reels-persiapan-ujian-tryout | 18124842256953819 |
