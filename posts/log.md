@@ -55,3 +55,4 @@
 | 2026-12-01 | reels | Gagal gara-gara umur (filter usia formasi); IG+TikTok+Threads+YouTube Shorts+Facebook | posts/2026-12-01-1430-reels-gagal-gara-gara-umur | 18091467332300894 |
 | 2026-12-01 | reels | Persiapan ujian: tryout 15 paket (10 pola 2019-2024 + 5 terbaru), SKB sesuai formasi, kelas online Kak Rusli; IG+TikTok(under review)+Threads+YouTube Shorts+Facebook | posts/2026-12-01-1530-reels-persiapan-ujian-tryout | 18124842256953819 |
 | 2026-12-01 | reels | Latihan soal pola bilangan (penalaran numerik, video jadi dari pengguna) | posts/2026-12-01-2150-reels-pola-bilangan | 18151049584497011 |
+| 2026-12-02 | reels | Cek formasi: gaji tertinggi/terendah + filter almahya.id/formasi | posts/2026-12-02-0712-reels-cek-formasi-gaji | 18134780972305419 |
