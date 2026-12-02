@@ -57,3 +57,4 @@
 | 2026-12-01 | reels | Latihan soal pola bilangan (penalaran numerik, video jadi dari pengguna) | posts/2026-12-01-2150-reels-pola-bilangan | 18151049584497011 |
 | 2026-12-02 | reels | Cek formasi: gaji tertinggi/terendah + filter almahya.id/formasi | posts/2026-12-02-0712-reels-cek-formasi-gaji | 18134780972305419 |
 | 2026-12-02 | reels | Psikotes CPNS 2026 di 7 instansi (video jadi dari pengguna, 6:37; Threads: teks + link karena batas 5 menit) | posts/2026-12-02-2250-reels-psikotes-7-instansi | IG shortcode Dgczc4Ch-YI |
+| 2026-12-03 | reels | Formasi dekat rumah (filter lokasi almahya.id/formasi) | posts/2026-12-03-0600-reels-formasi-dekat-rumah | 17920809942521653 |
