@@ -61,3 +61,4 @@
 | 2026-12-03 | reels | SKB Statistisi BPS (contoh soal + cara belajar, vertikal 8 mnt) | posts/2026-12-03-1010-reels-statistisi | DgeBiDMP2io |
 | 2026-12-04 | reels | Pilih formasi dekat rumah (lokasi saja, tanpa gaji); IG+TikTok+Threads+YouTube Shorts (https://youtube.com/shorts/a0Uki2WW3_k) | posts/2026-12-04-1320-reels-formasi-lokasi | 18647194234030771 |
 | 2026-12-04 | reels | Video vertikal SKB Penelaah Teknis Kebijakan (7 mnt); IG+TikTok+Threads (teks+tautan IG) | posts/2026-12-04-2110-reels-skb-penelaah-teknis-kebijakan | DghxvmcoN0d |
+| 2026-12-04 | reels | Reel SKB non CAT (11 instansi, psikotes BPK/Kemenkeu); IG+TikTok+YouTube Shorts (https://youtube.com/shorts/s5kIEqisWDk)+Threads+Facebook | posts/2026-12-04-2205-reels-skb-non-cat | 17917633761559179 |
