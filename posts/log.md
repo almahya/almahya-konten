@@ -62,3 +62,4 @@
 | 2026-12-04 | reels | Pilih formasi dekat rumah (lokasi saja, tanpa gaji); IG+TikTok+Threads+YouTube Shorts (https://youtube.com/shorts/a0Uki2WW3_k) | posts/2026-12-04-1320-reels-formasi-lokasi | 18647194234030771 |
 | 2026-12-04 | reels | Video vertikal SKB Penelaah Teknis Kebijakan (7 mnt); IG+TikTok+Threads (teks+tautan IG) | posts/2026-12-04-2110-reels-skb-penelaah-teknis-kebijakan | DghxvmcoN0d |
 | 2026-12-04 | reels | Reel SKB non CAT (11 instansi, psikotes BPK/Kemenkeu); IG+TikTok+YouTube Shorts (https://youtube.com/shorts/s5kIEqisWDk)+Threads+Facebook | posts/2026-12-04-2205-reels-skb-non-cat | 17917633761559179 |
+| 2026-12-05 | reels | Reel update pelamar CPNS (570.546 / 191.426, filter almahya.id); IG+TikTok+YouTube Shorts (https://youtube.com/shorts/NGwW0-XwLhA)+Facebook | posts/2026-12-05-0650-reels-update-pelamar-cpns | 18117481502593083 |
