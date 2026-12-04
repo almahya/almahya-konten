@@ -59,3 +59,4 @@
 | 2026-12-02 | reels | Psikotes CPNS 2026 di 7 instansi (video jadi dari pengguna, 6:37; Threads: teks + link karena batas 5 menit) | posts/2026-12-02-2250-reels-psikotes-7-instansi | IG shortcode Dgczc4Ch-YI |
 | 2026-12-03 | reels | Formasi dekat rumah (filter lokasi almahya.id/formasi) | posts/2026-12-03-0600-reels-formasi-dekat-rumah | 17920809942521653 |
 | 2026-12-03 | reels | SKB Statistisi BPS (contoh soal + cara belajar, vertikal 8 mnt) | posts/2026-12-03-1010-reels-statistisi | DgeBiDMP2io |
+| 2026-12-04 | reels | Pilih formasi dekat rumah (lokasi saja, tanpa gaji); IG+TikTok+Threads+YouTube Shorts (https://youtube.com/shorts/a0Uki2WW3_k) | posts/2026-12-04-1320-reels-formasi-lokasi | 18647194234030771 |
