@@ -60,3 +60,4 @@
 | 2026-12-03 | reels | Formasi dekat rumah (filter lokasi almahya.id/formasi) | posts/2026-12-03-0600-reels-formasi-dekat-rumah | 17920809942521653 |
 | 2026-12-03 | reels | SKB Statistisi BPS (contoh soal + cara belajar, vertikal 8 mnt) | posts/2026-12-03-1010-reels-statistisi | DgeBiDMP2io |
 | 2026-12-04 | reels | Pilih formasi dekat rumah (lokasi saja, tanpa gaji); IG+TikTok+Threads+YouTube Shorts (https://youtube.com/shorts/a0Uki2WW3_k) | posts/2026-12-04-1320-reels-formasi-lokasi | 18647194234030771 |
+| 2026-12-04 | reels | Video vertikal SKB Penelaah Teknis Kebijakan (7 mnt); IG+TikTok+Threads (teks+tautan IG) | posts/2026-12-04-2110-reels-skb-penelaah-teknis-kebijakan | DghxvmcoN0d |
