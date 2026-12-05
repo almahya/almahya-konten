@@ -63,3 +63,4 @@
 | 2026-12-04 | reels | Video vertikal SKB Penelaah Teknis Kebijakan (7 mnt); IG+TikTok+Threads (teks+tautan IG) | posts/2026-12-04-2110-reels-skb-penelaah-teknis-kebijakan | DghxvmcoN0d |
 | 2026-12-04 | reels | Reel SKB non CAT (11 instansi, psikotes BPK/Kemenkeu); IG+TikTok+YouTube Shorts (https://youtube.com/shorts/s5kIEqisWDk)+Threads+Facebook | posts/2026-12-04-2205-reels-skb-non-cat | 17917633761559179 |
 | 2026-12-05 | reels | Reel update pelamar CPNS (570.546 / 191.426, filter almahya.id); IG+TikTok+YouTube Shorts (https://youtube.com/shorts/NGwW0-XwLhA)+Facebook | posts/2026-12-05-0650-reels-update-pelamar-cpns | 18117481502593083 |
+| 2026-12-05 | reels | Reel Sharing Session BPS (Statistisi & Pranata Komputer, Rabu 9 Des 19.00 WIB); IG+TikTok+YouTube Shorts (https://youtube.com/shorts/FKWpX7mX4TI)+Threads+Facebook | posts/2026-12-05-2010-reels-sharing-session-bps | 18112767377252662 |
