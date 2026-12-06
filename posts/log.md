@@ -67,3 +67,4 @@
 | 2026-12-05 | reels | Reel Strategi SKD 2026 (4 strategi hari-H; TWK 65/TIU 80/TKP 166); IG+TikTok+YouTube Shorts (https://youtube.com/shorts/h9VQMgeZ_3g)+Threads+Facebook | posts/2026-12-05-2310-reels-strategi-skd | 18127865776722941 |
 | 2026-12-06 | reels | Video edit semua platform (Skor SKD 400+, jangan berhenti di SKD) | posts/2026-12-06-1000-reels-semua-platform | 17901818424409317 |
 | 2026-12-06 | reels | IPK berbeda di SSCASN (solusi BKN) | posts/2026-12-06-1200-reels-ipk-sscasn | 17921755536541285 |
+| 2026-12-06 | reels | SKB Pranata SDM Aparatur Terampil (vertikal IG+TikTok+Threads; YouTube horizontal https://youtu.be/igwgmDr3SLo) | posts/2026-12-06-1230-reels-skb-pranata-sdm | 18094879316302261 |
