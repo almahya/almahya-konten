@@ -70,3 +70,4 @@
 | 2026-12-06 | reels | SKB Pranata SDM Aparatur Terampil (vertikal IG+TikTok+Threads; YouTube horizontal https://youtu.be/igwgmDr3SLo) | posts/2026-12-06-1230-reels-skb-pranata-sdm | 18094879316302261 |
 | 2026-12-06 | note | TikTok diposting ulang kualitas penuh (1080P via unggah per-bagian): Skor SKD 400+, IPK SSCASN, SKB Pranata; versi 360P lama disembunyikan (Only me) | - | - |
 | 2026-12-06 | reels | Bingung pilih formasi (almahya.id/formasi); IG+TikTok+YouTube Shorts (https://youtube.com/shorts/ZuAFDfQ4ZgQ)+Threads+Facebook; semua file penuh 1080x1920 | posts/2026-12-06-2030-reels-formasi-bingung | 17981325692932122 |
+| 2026-12-07 | reels | SKB Calon Hakim MA 2026 (Analis Perkara Peradilan), video 8:21 vertikal 1080x1920 + subtitle rapi; IG+TikTok (1080P)+Threads (potongan 4:40)+YouTube horizontal (https://youtu.be/ADUQlS7lKz8) | posts/2026-12-07-0810-reels-calon-hakim-ma | 18476397415185423 |
