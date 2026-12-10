@@ -79,3 +79,4 @@
 | 2026-12-10 | reels-zoominar-persiapan-cpns-bps | IG: tayang (reel/DgvxR09vpV6, Windsor timeout tapi terposting) · TikTok: under review · Threads: post/Dgvx5CDEgwt (potongan 4:40) · FB Reels: dikirim, belum terlihat di grid saat dicek · YouTube: tidak (sesuai perintah) |
 | 2026-12-10 | reels-zoominar-pemeriksa-ahli-pertama | IG: tayang (media id 17918328984556448) · TikTok/YouTube Shorts/Threads/FB: belum, Chrome tidak terhubung |
 | 2026-12-10 | reels-zoominar-pemeriksa-ahli-pertama (lanjutan) | TikTok: under review · YouTube Shorts: https://youtube.com/shorts/qYt4VjjsnTI · Threads: post/DgxA_jBkqdm · FB Reels: tayang (cover poster) |
+| 2026-12-11 | reels-update-pelamar-cpns-bkn | IG: tayang (media id 18201245845389300) · TikTok: dikirim (Post now dikonfirmasi, under review) · YouTube Shorts: https://youtube.com/shorts/KIZ77tZQ3SQ · Threads: post/DgyRn6GEnDs · FB Reels: dikirim, "sedang diproses", belum terlihat di grid saat dicek |
