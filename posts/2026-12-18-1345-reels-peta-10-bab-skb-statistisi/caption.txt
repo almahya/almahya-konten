@@ -1,0 +1,7 @@
+Buku ajar SKB Statistisi Ahli Pertama almahya: 10 bab, 378 halaman. Volume I (kemampuan umum): data dan skala pengukuran, statistik deskriptif, peluang dan distribusi, teknik sampling, statistik inferensia. Volume II (kemampuan khusus): persiapan kegiatan statistik, pengumpulan, pengolahan, analisis, dan diseminasi.
+
+Tiga pendalaman di video: standard error = σ/√n (sampel 4x → SE setengahnya, dan tidak ada batas universal n = 30), kekeliruan penjudi pada lemparan koin, serta alur pengolahan data dan beda data–indikator–pesan saat rilis. Ditutup satu soal hitung SE.
+
+Sepuluh bab ini ada di kelas SKB Statistisi almahya.id, dengan latihan soal tiap materi dan tryout.
+
+#CPNS2026 #SKB #Statistisi #BPS #almahyaid
