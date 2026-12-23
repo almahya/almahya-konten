@@ -1,0 +1,93 @@
+{
+  "formasi": "Pemeriksa Ahli Pertama",
+  "jeda_berpikir": 5,
+  "hook": {
+    "teks": "Satu kuitansi dibayar tiga kali. Berapa kelebihannya?",
+    "narasi": "Kamu pemeriksa B P K. Di mejamu ada satu kuitansi, tapi uangnya keluar tiga kali. Temuannya berapa?"
+  },
+  "soal": [
+    {
+      "id": "f50d919fc7",
+      "sumber": "Paket_Lengkap_SKB_Pemeriksa_Ahli_Pertama_BPK_ALMAHYA (1).zip/03_Bank_LMS_Per_Bab/Soal_BPK-KK-06.csv",
+      "baris": 16,
+      "topik": "Aspek hukum pemeriksaan",
+      "pertanyaan": "Satu kuitansi sah Rp37,5 juta ternyata dibayarkan tiga kali. Jika hanya satu pembayaran yang seharusnya terjadi, berapa nilai pembayaran tanpa hak sebelum pemulihan?",
+      "opsi": {
+        "A": "Rp0.",
+        "B": "Rp75 juta.",
+        "C": "Rp112,5 juta.",
+        "D": "Rp150 juta.",
+        "E": "Rp37,5 juta."
+      },
+      "kunci": "B",
+      "pembahasan_asli": "Jawaban benar: B. Rp75 juta. Total dibayar 3×37,5=112,5 juta. Kurangi hak pembayaran 37,5 juta sehingga selisih 75 juta. Nilai yang sah tidak dimasukkan sebagai pembayaran berlebih. Opsi A: Pengeluaran tambahan nyata berdasarkan fakta soal. Opsi C: Mencakup pembayaran pertama yang sah. Opsi D: Menghitung jumlah pembayaran yang tidak ada dalam soal. Opsi E: Hanya menghitung satu dari dua pembayaran tambahan.",
+      "pembahasan_layar": "Total keluar 3 x Rp37,5 juta = Rp112,5 juta. Haknya hanya satu kali bayar, Rp37,5 juta. Pembayaran tanpa hak: Rp75 juta.",
+      "narasi_tanya": "Kuitansi sah tiga puluh tujuh koma lima juta dibayarkan tiga kali. Berapa nilai pembayaran tanpa hak?",
+      "narasi_bahas": "Pilih B, tujuh puluh lima juta. Pembayaran pertama itu sah, jadi yang dihitung cuma dua sisanya. Kalau kamu jawab seratus dua belas koma lima juta, yang sah ikut terhitung."
+    },
+    {
+      "id": "63e797717b",
+      "sumber": "Pemeriksa_Ahli_Pertama_Semua_Materi_dan_Soal.zip/KK9_Pelaporan_Pemeriksaan_v1.csv",
+      "baris": 16,
+      "topik": "Pelaporan pemeriksaan",
+      "pertanyaan": "Pemeriksa menulis bahwa pembayaran dilakukan sebelum pekerjaan selesai. Pernyataan itu merupakan atribut temuan berupa...",
+      "opsi": {
+        "A": "Rekomendasi",
+        "B": "Kriteria",
+        "C": "Akibat",
+        "D": "Sebab",
+        "E": "Kondisi"
+      },
+      "kunci": "E",
+      "pembahasan_asli": "Dasar: Kondisi adalah keadaan yang ditemukan, sedangkan kriteria adalah ukuran yang seharusnya. Alasan benar: Pernyataan tentang apa yang terjadi adalah kondisi. Pengecoh: Kriteria memuat ukuran seperti kontrak, sebab memuat alasan, akibat memuat dampak, dan rekomendasi memuat tindakan perbaikan.",
+      "pembahasan_layar": "Kondisi = keadaan yang ditemukan. Kriteria = ukuran yang seharusnya, misalnya isi kontrak. Sebab = alasannya, akibat = dampaknya.",
+      "narasi_tanya": "Sekarang temuannya ditulis. Pemeriksa mencatat, pembayaran dilakukan sebelum pekerjaan selesai. Kalimat itu termasuk unsur temuan yang mana?",
+      "narasi_bahas": "Ini E, kondisi, karena isinya fakta yang ditemukan di lapangan. Banyak yang tertukar dengan kriteria, padahal kriteria itu aturan yang seharusnya dipenuhi."
+    },
+    {
+      "id": "5aac37f50b",
+      "sumber": "Paket_Lengkap_SKB_Pemeriksa_Ahli_Pertama_BPK_ALMAHYA (1).zip/03_Bank_LMS_Per_Bab/Soal_BPK-KK-07.csv",
+      "baris": 37,
+      "topik": "Pemeriksaan laporan keuangan",
+      "pertanyaan": "Pemeriksa menguji transaksi penjualan/pembayaran di sekitar tanggal 31 Desember untuk memastikan dicatat pada tahun yang benar. Asersi yang terutama diuji?",
+      "opsi": {
+        "A": "Independensi pemeriksa.",
+        "B": "Efisiensi proses.",
+        "C": "Kepemilikan tanah.",
+        "D": "Pisah batas (cut-off).",
+        "E": "Jumlah anggota tim."
+      },
+      "kunci": "D",
+      "pembahasan_asli": "Jawaban benar: D. Pisah batas (cut-off). Pisah batas menguji penempatan transaksi pada periode yang tepat. Pengujian sekitar akhir tahun membantu menemukan transaksi yang dicatat terlalu awal atau terlambat. Opsi A: Merupakan prinsip etika. Opsi B: Merupakan tujuan kinerja. Opsi C: Tidak langsung terkait periode transaksi. Opsi E: Bukan asersi laporan.",
+      "pembahasan_layar": "Pisah batas menguji apakah transaksi dicatat pada periode yang tepat, tidak terlalu awal dan tidak terlambat melewati akhir tahun.",
+      "narasi_tanya": "Geser ke akhir tahun. Transaksi di sekitar tiga puluh satu Desember diuji, supaya tercatat di tahun yang benar. Asersi apa yang diperiksa?",
+      "narasi_bahas": "Jawabannya D, pisah batas, atau cut-off. Kata kuncinya tahun yang benar. Kalau soal menyebut periode pencatatan, ingat pisah batas."
+    },
+    {
+      "id": "61c0b58474",
+      "sumber": "Pemeriksa_Ahli_Pertama_Semua_Materi_dan_Soal.zip/KK7_SPKN_v1.csv",
+      "baris": 41,
+      "topik": "Standar pemeriksaan (SPKN)",
+      "pertanyaan": "Opini wajar dengan pengecualian diberikan bila salah saji...",
+      "opsi": {
+        "A": "Pervasif tetapi tidak material",
+        "B": "Material dan pervasif",
+        "C": "Material tetapi tidak pervasif",
+        "D": "Tidak dapat dinilai karena bukti hilang seluruhnya",
+        "E": "Tidak material"
+      },
+      "kunci": "C",
+      "pembahasan_asli": "Dasar: Lampiran IV Peraturan BPK 1/2026 menetapkan WDP untuk salah saji material tetapi tidak pervasif dan tidak wajar untuk yang material dan pervasif. Alasan benar: WDP berada pada tingkat material tidak pervasif. Pengecoh: Material dan pervasif menghasilkan tidak wajar, tidak material tidak memodifikasi opini, dan bukti hilang seluruhnya mengarah pada tidak menyatakan pendapat.",
+      "pembahasan_layar": "Material tetapi tidak pervasif: WDP. Material dan pervasif: tidak wajar. Bukti tidak cukup dan dampaknya pervasif: tidak menyatakan pendapat.",
+      "narasi_tanya": "Terakhir, yang paling sering menjebak. Opini wajar dengan pengecualian diberikan kalau salah sajinya seperti apa?",
+      "narasi_bahas": "Kuncinya C, material tetapi tidak pervasif. Hati-hati dengan opsi B. Kalau material dan juga pervasif, opininya sudah tidak wajar."
+    }
+  ],
+  "penawaran": {
+    "judul": "Mau jadi pemeriksa BPK? Siapkan semua tahapnya",
+    "skd": "Tryout TWK, TIU, dan TKP, termasuk hitungan cepat",
+    "skb": "SPKN, keuangan negara, dan pelaporan, lengkap dengan tryout",
+    "psikotes": "Latihan psikotes BPK dengan hasil simulasi langsung",
+    "narasi": "Empat soal tadi baru sebagian kecil dari materi pemeriksa. Sebelum sampai ke sana, ada S K D, dan paket tryout-nya sudah siap. Lanjut ke paket S K B Pemeriksa Ahli Pertama, dari standar pemeriksaan sampai pelaporan. Lalu ada paket psikotes B P K buat latihan non C A T. Semuanya ada di almahya titik i d."
+  }
+}
