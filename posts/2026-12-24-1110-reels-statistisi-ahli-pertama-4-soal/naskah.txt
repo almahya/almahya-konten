@@ -1,0 +1,37 @@
+Naik sepuluh persen, lalu turun sepuluh persen. Balik ke angka semula, kan? Hati-hati, itu jebakan.
+
+[long pause]
+
+Kita mulai dari yang kelihatannya gampang. Rumah tangga diberi nomor nol nol satu, nol nol dua, dan seterusnya. Itu skala apa?
+
+[long pause]
+
+D, nominal. Memang bentuknya angka, tapi fungsinya cuma nama. Yang memilih ordinal biasanya terkecoh karena nomornya berurutan.
+
+[long pause]
+
+Berikutnya, data survei. Tiga rumah tangga, pengeluarannya dua, tiga, dan lima juta. Masing-masing berbobot lima puluh. Berapa perkiraan total populasinya?
+
+[long pause]
+
+Hasilnya lima ratus juta, opsi C. Jumlahkan dulu jadi sepuluh juta, baru dikali lima puluh. Bobot itu artinya satu sampel mewakili lima puluh rumah tangga.
+
+[long pause]
+
+Yang ini angka langganan peneliti. Kepercayaan sembilan puluh lima persen, galat lima persen, proporsinya belum diketahui. Butuh berapa sampel?
+
+[long pause]
+
+Tiga ratus delapan puluh lima, jawabannya E. Hitungannya tiga ratus delapan puluh empat koma sekian, lalu dibulatkan ke atas. Untuk ukuran sampel, jangan dibulatkan ke bawah.
+
+[long pause]
+
+Sekarang jebakan yang tadi. Indeks produksi naik sepuluh persen, lalu turun sepuluh persen. Perubahan totalnya berapa?
+
+[long pause]
+
+Turun satu persen, opsi B. Dari seratus naik ke seratus sepuluh. Turun sepuluh persennya dihitung dari seratus sepuluh, jadi tinggal sembilan puluh sembilan.
+
+[long pause]
+
+Kena jebakan di nomor berapa? Biar terbiasa dengan hitungan cepat, ada paket S K D di almahya. Untuk bidangnya, ambil paket S K B Statistisi, dari rancangan survei sampai analisis data. Ada juga paket psikotes, kalau instansi pilihanmu mengadakannya. Cek semuanya di almahya titik i d.
