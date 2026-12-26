@@ -1,0 +1,93 @@
+{
+ "formasi": "Calon Hakim Agama",
+ "jeda_berpikir": 6,
+ "hook": {
+  "teks": "Masa tunggu cerai mati: 4 bulan 10 hari atau 130 hari?",
+  "narasi": "Suami meninggal, berapa lama masa tunggu istrinya? Empat bulan sepuluh hari, atau seratus tiga puluh hari? Di soal, jawabannya cuma satu."
+ },
+ "soal": [
+  {
+   "id": "51398ee971",
+   "sumber": "SKB Analis Perkara Peradilan Calon Hakim Agama - Lengkap.zip/Materi dan Soal/KU-05 Hukum Privat dan Publik.csv",
+   "baris": 7,
+   "topik": "Hukum perkawinan",
+   "pertanyaan": "Batas umur perkawinan bagi pria dan wanita menurut Pasal 7 ayat (1) UU 1/1974 sebagaimana diubah UU 16/2019 adalah ....",
+   "opsi": {
+    "A": "16 tahun",
+    "B": "18 tahun",
+    "C": "17 tahun",
+    "D": "19 tahun",
+    "E": "21 tahun 6 bulan"
+   },
+   "kunci": "D",
+   "pembahasan_asli": "Pasal 7 ayat (1) UU 1/1974 sebagaimana diubah UU 16/2019 mengizinkan perkawinan bila pria dan wanita sudah mencapai umur 19 tahun. Umur 18 tahun dipakai Pasal 47 dan Pasal 50 untuk kekuasaan orang tua dan perwalian. Batas umur ini melayani kepentingan umum.",
+   "pembahasan_layar": "Dulu wanita boleh menikah pada umur 16 tahun. Sejak UU 16/2019, pria dan wanita sama-sama 19 tahun. Di bawah itu perlu dispensasi pengadilan.",
+   "narasi_tanya": "Pembuka dulu. Setelah Undang-Undang Perkawinan diubah tahun dua ribu sembilan belas, berapa batas umur menikah untuk pria dan wanita?",
+   "narasi_bahas": "Sembilan belas tahun, dua-duanya. Itu opsi D. Angka enam belas adalah aturan lama untuk wanita, jadi jangan terpancing."
+  },
+  {
+   "id": "ffcbb71a75",
+   "sumber": "SKB Analis Perkara Peradilan Calon Hakim Agama - Lengkap.zip/Materi dan Soal/KK-01 Hukum Acara Perdata.csv",
+   "baris": 11,
+   "topik": "Hukum acara perdata",
+   "pertanyaan": "Ahli waris di Jember menggugat saudaranya yang tinggal di Madiun mengenai waris. Gugatan pada dasarnya diajukan ke pengadilan agama di ....",
+   "opsi": {
+    "A": "Jember",
+    "B": "tempat pewaris menikah",
+    "C": "Surabaya",
+    "D": "Jember atau Surabaya",
+    "E": "Madiun"
+   },
+   "kunci": "E",
+   "pembahasan_asli": "Pasal 118 ayat (1) HIR menunjuk pengadilan di daerah hukum tempat tinggal tergugat, yaitu Madiun. Aturan ini berlaku dalam perkara waris karena UU 7/1989 tidak memuat tempat khusus. Tempat tinggal penggugat baru dipakai bila tempat tinggal tergugat tidak dikenal menurut ayat (3).",
+   "pembahasan_layar": "Pasal 118 ayat (1) HIR: gugatan diajukan di tempat tinggal tergugat. Penggugat di Jember, tergugat di Madiun, jadi ke PA Madiun.",
+   "narasi_tanya": "Sekarang kamu di meja pendaftaran. Orang Jember mau menggugat waris saudaranya yang tinggal di Madiun. Ia harus mendaftar ke pengadilan agama mana?",
+   "narasi_bahas": "Ke Madiun, opsi E. Patokannya tempat tinggal tergugat, bukan penggugat. Orang yang digugat tidak boleh dipaksa datang jauh-jauh."
+  },
+  {
+   "id": "03d6d87663",
+   "sumber": "SKB Analis Perkara Peradilan Calon Hakim Agama - Lengkap.zip/Materi dan Soal/KK-10 Asas Hukum.csv",
+   "baris": 20,
+   "topik": "Asas pembuktian",
+   "pertanyaan": "Suami menyatakan rumah berasal dari warisan ayahnya untuk membantah dalil harta bersama. Beban membuktikan asal warisan itu berada pada ....",
+   "opsi": {
+    "A": "saksi istri",
+    "B": "panitera",
+    "C": "suami",
+    "D": "hakim",
+    "E": "istri"
+   },
+   "kunci": "C",
+   "pembahasan_asli": "Pasal 163 HIR membebankan pembuktian kepada orang yang mengemukakan peristiwa untuk menguatkan haknya atau membantah hak orang lain. Suami mendalilkan peristiwa warisan, sehingga ia membuktikannya. Istri membuktikan dalilnya sendiri, yaitu perolehan selama perkawinan.",
+   "pembahasan_layar": "Pasal 163 HIR: siapa yang mengaku punya hak atau membantah hak orang lain, wajib membuktikannya. Suami mendalilkan warisan, suami yang membuktikan.",
+   "narasi_tanya": "Di ruang sidang, suami bilang, rumah ini warisan ayah saya, bukan harta bersama. Siapa yang harus membuktikan asal warisan itu?",
+   "narasi_bahas": "Suami, opsi C. Dia yang mengucapkan dalilnya, dia juga yang membuktikan. Istri cukup membuktikan bahwa rumah itu diperoleh selama perkawinan."
+  },
+  {
+   "id": "6720909797",
+   "sumber": "SKB Analis Perkara Peradilan Calon Hakim Agama - Lengkap.zip/Materi dan Soal/KK-03 Hukum Perdata.csv",
+   "baris": 8,
+   "topik": "Hukum keluarga",
+   "pertanyaan": "Waktu tunggu bagi janda yang perkawinannya putus karena kematian menurut Pasal 39 PP 9/1975 adalah ....",
+   "opsi": {
+    "A": "90 hari",
+    "B": "130 hari",
+    "C": "30 hari",
+    "D": "4 bulan 10 hari",
+    "E": "100 hari"
+   },
+   "kunci": "B",
+   "pembahasan_asli": "Pasal 39 ayat (1) huruf a PP 9/1975 menetapkan 130 hari bagi perkawinan yang putus karena kematian. Sembilan puluh hari berlaku bagi janda karena perceraian yang tidak berdatang bulan. Janda yang hamil menjalani waktu tunggu sampai melahirkan.",
+   "pembahasan_layar": "Pasal 39 PP 9/1975: 130 hari bila putus karena kematian. KHI Pasal 153 menulis angka yang sama. Bila hamil, sampai melahirkan.",
+   "narasi_tanya": "Ini dia yang di awal. Menurut Pasal tiga puluh sembilan P P sembilan tahun seribu sembilan ratus tujuh puluh lima, berapa masa tunggu istri yang suaminya meninggal?",
+   "narasi_bahas": "Seratus tiga puluh hari, opsi B. Empat bulan sepuluh hari itu bunyi ketentuan fikihnya, sedangkan soal menanyakan pasalnya. Baca dulu dasar hukum yang diminta."
+  }
+ ],
+ "penawaran": {
+  "judul": "Calon hakim harus hafal dasar hukumnya",
+  "skd": "Tryout TWK, TIU, dan TKP dengan pembahasan",
+  "skb": "Materi umum dan khusus, 50 soal tiap materi, dan tryout",
+  "psikotes": "Tersedia latihan psikotes Mahkamah Agung",
+  "narasi": "Dapat berapa? Kalau pasalnya masih sering tertukar, latihannya perlu ditambah. Awali dengan paket S K D. Setelah itu paket S K B Calon Hakim Agama, dari hukum acara sampai sidang elektronik. Untuk tahap berikutnya, ada paket psikotes Mahkamah Agung. Kunjungi almahya titik i d."
+ }
+}
